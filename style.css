@@ -1,0 +1,165 @@
+body{
+    margin:0;
+    font-family:tahoma;
+    text-align:center;
+    background:linear-gradient(to bottom,#87CEEB,#E0FFFF);
+    min-height:100vh;
+}
+
+.container{
+    padding:30px;
+}
+
+h1{
+    color:#333;
+}
+h2{
+    color:#2d3436;
+    margin:5px;
+    font-size:28px;
+}
+
+h3{
+    color:#34495e;
+    margin:5px;
+    font-size:22px;
+}
+
+h4{
+    color:#636e72;
+    margin:5px;
+    font-size:18px;
+}
+
+h5{
+    color:#555;
+    margin-top:10px;
+    font-style:italic;
+    font-size:16px;
+}
+
+h1{
+    color:#0984e3;
+    margin-top:20px;
+    font-size:32px;
+}
+
+select{
+    padding:8px 15px;
+    font-size:18px;
+    margin:20px;
+    border-radius:8px;
+}
+
+.balloons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top:40px;
+}
+
+.balloon{
+    width:90px;
+    height:110px;
+    border-radius:50%;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    line-height:110px;
+    cursor:pointer;
+    position:relative;
+    animation:float 2s infinite alternate;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.balloon::after{
+    content:"";
+    width:2px;
+    height:50px;
+    background:black;
+    position:absolute;
+    left:44px;
+    bottom:-50px;
+}
+
+.red{background:#ff4757;}
+.blue{background:#1e90ff;}
+.green{background:#2ed573;}
+.orange{background:#ffa502;}
+.purple{background:#a55eea;}
+.pink{background:#ff6bcb;}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-15px);
+    }
+}
+
+.pop{
+    transform:scale(0);
+    opacity:0;
+    transition:.5s;
+}
+
+#question{
+    margin:60px auto;
+    width:80%;
+    max-width:600px;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+#resetBtn{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#2ed573;
+    color:white;
+    cursor:pointer;
+}
+
+#resetBtn:hover{
+    transform:scale(1.05);
+}
+/* 📱 ریسپانسیو برای موبایل */
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .balloons {
+    gap: 15px;
+  }
+
+  .balloon {
+    width: 70px;
+    height: 90px;
+    font-size: 22px;
+    line-height: 90px;
+  }
+
+  #question {
+    font-size: 18px;
+    width: 90%;
+  }
+
+  select {
+    font-size: 16px;
+    width: 80%;
+  }
+
+  #resetBtn {
+    width: 80%;
+    font-size: 16px;
+  }
+}
